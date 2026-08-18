@@ -6,6 +6,8 @@
     <title>DakarContact - Annuaire de contacts</title>
     <!-- CDN Tailwind CSS pour la phase de démarrage -->
     <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body class="bg-slate-50 text-slate-900 min-h-screen flex flex-col font-sans">
 
