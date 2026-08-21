@@ -1,6 +1,6 @@
 # 📱 DakarContact - Annuaire de contacts moderne
 
-> **DakarContact** est une application web moderne développée avec **Laravel** et **Tailwind CSS** permettant de gérer efficacement un annuaire de contacts (CRUD).
+> **DakarContact** est une application web développée avec **Laravel** et **Tailwind CSS** permettant de gérer efficacement un annuaire de contacts (CRUD).
 
 ---
 
@@ -14,10 +14,10 @@
 
 ## ✨ Fonctionnalités clés
 
-* 👤 **Gestion des contacts (CRUD) :** Ajouter, afficher, modifier et supprimer un contact.
+* 👤 **Gestion des contacts (CRUD) :** Ajouter, afficher, consulter, modifier et supprimer un contact.
 * 🔍 **Recherche dynamique :** Filtrage par prénom, nom ou e-mail.
 * 📄 **Pagination :** Navigation fluide entre les pages de contacts.
-* ✅ **Validation des données :** Sécurisation des formulaires avec les Form Requests.
+* ✅ **Validation avancée :** Contrôle des données saisies avec les Form Requests (e-mail unique, champs obligatoires).
 
 ---
 
