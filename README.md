@@ -1,26 +1,23 @@
-# 🚀 SenGes - Plateforme de Gestion
+# 📱 DakarContact - Annuaire de contacts moderne
 
-> **SenGes** est une application web moderne développée avec Laravel et Tailwind CSS, déployée sur Render avec une base de données PostgreSQL.
-
-🌐 **Démo en ligne :** [https://senges.onrender.com](https://senges.onrender.com)
+> **DakarContact** est une application web moderne développée avec **Laravel** et **Tailwind CSS** permettant de gérer efficacement un annuaire de contacts (CRUD).
 
 ---
 
 ## 🛠️ Technologies utilisées
 
-* **Backend :** PHP 8.2 / Laravel
+* **Backend :** PHP / Laravel
 * **Frontend :** Blade, Tailwind CSS, Vite
-* **Base de données :** PostgreSQL (Production) / MySQL (Local)
-* **Déploiement & Conteneurisation :** Docker, Apache, Render
+* **Base de données :** MySQL
 
 ---
 
 ## ✨ Fonctionnalités clés
 
-* 🔐 Authentification & Gestion des utilisateurs
-* 📊 Tableau de bord interactif
-* ⚡ Interface responsive avec Tailwind CSS
-* 🗄️ Migrations et Seeders automatisés
+* 👤 **Gestion des contacts (CRUD) :** Ajouter, afficher, modifier et supprimer un contact.
+* 🔍 **Recherche dynamique :** Filtrage par prénom, nom ou e-mail.
+* 📄 **Pagination :** Navigation fluide entre les pages de contacts.
+* ✅ **Validation des données :** Sécurisation des formulaires avec les Form Requests.
 
 ---
 
@@ -28,5 +25,5 @@
 
 1. **Cloner le projet :**
    ```bash
-   git clone [https://github.com/boubacar2926-dev/SenGes.git](https://github.com/boubacar2926-dev/SenGes.git)
-   cd SenGes
+   git clone [https://github.com/boubacar2926-dev/dakarcontact.git](https://github.com/boubacar2926-dev/dakarcontact.git)
+   cd dakarcontact
